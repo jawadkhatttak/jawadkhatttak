@@ -2,7 +2,7 @@
 
 # Hi, I'm Jawad Abdul Bari
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1200&color=2B5FD9&center=true&vCenter=true&width=640&lines=Software+Engineer+%7C+Backend;Building+secure%2C+privacy-first+web+apps;Exploring+blockchain+and+zero-knowledge+proofs" alt="Software Engineer | Backend · Building secure, privacy-first web apps · Exploring blockchain and zero-knowledge proofs">
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1500&color=2B5FD9&center=true&vCenter=true&width=760&lines=Backend+engineer+who+ships+tools+that+work+on+real+problems;My+phishing+detector+flagged+a+live+page+VirusTotal+had+no+record+of;Anonymous+university+voting+with+zero-knowledge+proofs" alt="Backend engineer building tools that work on real problems. My phishing detector flagged a live page VirusTotal had no record of.">
 
 <a href="https://jawadkhatttak.github.io/"><img src="https://img.shields.io/badge/Portfolio-jawadkhatttak.github.io-2B5FD9?style=flat&logo=githubpages&logoColor=white" alt="Portfolio"></a>
 <a href="https://www.linkedin.com/in/jawad-abdul-bari/"><img src="https://img.shields.io/badge/LinkedIn-Jawad_Abdul_Bari-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
@@ -13,22 +13,26 @@
 
 ## About me
 
-I'm a Computer Science student who builds complete, working applications, from the interface to the
-backend and the data. My focus is **backend systems and APIs**, with interests in **AI-powered
-applications**, **web security** and **blockchain**.
+I'm a final-year Computer Science student who builds backend systems for **real problems**, not tutorial
+clones, and tests them against real data. My focus is **backend systems and APIs**, with work in
+**AI-powered applications**, **web security** and **blockchain**.
 
-- Building document-grounded AI assistants with retrieval-augmented generation (RAG)
-- Designing security tools that explain *why* something is risky, not just *that* it is
-- Applying zero-knowledge proofs to real privacy problems
-- **Open to full-time roles and internships** in backend and software engineering
+- **Security tool that caught what VirusTotal missed.** URL Guardian flagged a brand-new Facebook phishing page
+  that VirusTotal had no record of. My own HTML-inspection layer detected it
+  ([read the report](https://github.com/jawadkhatttak/URL-Guardian-v3#proof-it-catches-what-virustotal-misses)).
+- **Exam tutor for a real exam.** PaperWise answers BISE Peshawar Class 9 and 10 questions with textbook page
+  citations, past-paper matching and mock exams. The right page is in the top 3 results for 96.0% of 101 test questions.
+- **Anonymous voting without a voter wallet.** Students vote once, anonymously, through zero-knowledge proofs, and the count is publicly checkable.
+- I write down what each project cannot do. Limits are in every README.
+- **Open to full-time roles and internships** in backend and software engineering.
 
 ## Featured projects
 
 | Project | What it does | Built with |
 | --- | --- | --- |
-| [**PaperWise**](https://github.com/jawadkhatttak/PaperWise) | Exam-prep tutor for BISE Peshawar Class 9 and 10 Chemistry and Physics: answers with textbook page citations, past-paper matching, practice and mock exams | Python, FastAPI, PostgreSQL, FAISS, BM25, React, TypeScript |
-| [**Anonymous University E-Voting**](https://github.com/jawadkhatttak/Blockchain-based-Voting-system-for-university) | Students vote once and anonymously with zero-knowledge proofs; a relayer pays the fees and anyone can verify the result | Solidity, Semaphore, TypeScript, React, Node.js, MongoDB |
-| [**URL Guardian v3**](https://github.com/jawadkhatttak/URL-Guardian-v3) | Phishing and malicious-URL detection combining lexical analysis, DNS, WHOIS, page content and VirusTotal into an explainable risk score, with scan history and an evaluation harness | React, Node.js, Express, SQLite |
+| [**URL Guardian v3**](https://github.com/jawadkhatttak/URL-Guardian-v3) | Phishing detection that reads the page itself, so it can flag new pages no blacklist knows yet. Combines lexical analysis, DNS, WHOIS, HTML inspection and VirusTotal into an explainable 0 to 100 risk score. **[Proof: it caught a live Facebook phishing page VirusTotal had no record of.](https://github.com/jawadkhatttak/URL-Guardian-v3#proof-it-catches-what-virustotal-misses)** | React, Node.js, Express, SQLite |
+| [**PaperWise**](https://github.com/jawadkhatttak/PaperWise) | Exam tutor for BISE Peshawar Class 9 and 10 Chemistry and Physics. Answers cite the textbook page (from the database, never the model), match past papers, and run timed mock exams. 266 backend and 37 frontend tests | Python, FastAPI, PostgreSQL, FAISS, BM25, React, TypeScript |
+| [**Blockchain-Based University Voting System**](https://github.com/jawadkhatttak/Blockchain-based-Voting-system-for-university) | Anonymous university elections: eligibility proved with Semaphore zero-knowledge proofs, one vote each, a relayer pays gas so students need no wallet, and anyone can verify the result. In my literature review of nine existing e-voting approaches, none offered all six target properties together. 119 automated tests | Solidity, Semaphore, TypeScript, React, Node.js, MongoDB |
 | [**RAG Document Assistant**](https://github.com/jawadkhatttak/rag-document-assistant) | Ask questions about your own PDF and TXT files and get answers grounded in them, with the sources shown beside each answer | Python, FastAPI, FAISS, React, OpenRouter |
 | [**Personal Finance CSV Dashboard**](https://github.com/jawadkhatttak/Personal-Finance-CSV-Dashboard) | Privacy-first spending insights from a bank CSV export, running entirely in the browser | JavaScript |
 | [**GitHub Profile Analyzer**](https://github.com/jawadkhatttak/GitHub-Profile-Analyzer) | Visual breakdown of any GitHub profile's languages, top repositories and developer style | JavaScript, GitHub API |
