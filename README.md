@@ -2,7 +2,7 @@
 
 # Hi, I'm Jawad Abdul Bari
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1500&color=2B5FD9&center=true&vCenter=true&width=760&lines=Backend+engineer+who+ships+tools+that+work+on+real+problems;My+phishing+detector+flagged+a+live+page+VirusTotal+had+no+record+of;Anonymous+university+voting+with+zero-knowledge+proofs" alt="Backend engineer building tools that work on real problems. My phishing detector flagged a live page VirusTotal had no record of.">
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1500&color=2B5FD9&center=true&vCenter=true&width=720&lines=Backend+engineer+building+real-world+tools;Caught+a+phishing+page+VirusTotal+missed;Anonymous+voting+with+zero-knowledge+proofs" alt="Backend engineer building real-world tools. Caught a phishing page VirusTotal missed. Anonymous voting with zero-knowledge proofs.">
 
 <a href="https://jawadkhatttak.github.io/"><img src="https://img.shields.io/badge/Portfolio-jawadkhatttak.github.io-2B5FD9?style=flat&logo=githubpages&logoColor=white" alt="Portfolio"></a>
 <a href="https://www.linkedin.com/in/jawad-abdul-bari/"><img src="https://img.shields.io/badge/LinkedIn-Jawad_Abdul_Bari-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
